@@ -14,6 +14,8 @@ data class Product(
     @SerialName("price_da") val priceDA: Int = 0,
     @SerialName("original_price_da") val originalPriceDA: Int = 0,
     @SerialName("stock_quantity") val stockQuantity: Int = 0,
+    @SerialName("image_url") val imageUrl: String? = null,
+    @SerialName("photo_url") val photoUrl: String? = null,
     @SerialName("hoodie_color") val hoodieColor: String? = null,
     @SerialName("accent_color") val accentColor: String? = null,
     @SerialName("is_active") val isActive: Boolean = true,
